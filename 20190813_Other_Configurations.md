@@ -26,3 +26,4 @@ Search weather openwrt on github.com/ or baidu.com/ or somewhere else.
 If there are too much outputs aren't match your prospect, you can use advanced search for more details.  
 > <tr><td width="33%"><%:本地天气%></td><td > <iframe width="800" scrolling="no" height="120" frameborder="0" allowtransparency="true" src="//i.tianqi.com/index.php?c=code&id=19&icon=3&py=chengdu&temp=1&num=5&site=12"></iframe></td></tr>  
 
+And when you find the usable result, make it usable in your codes.
